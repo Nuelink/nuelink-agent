@@ -77,6 +77,10 @@ nuelink-cli posts:create \
 text splitting on supported platforms. The JSON/API `autoThreadText` field has
 the same default when omitted.
 
+Every poll requires a question, 2 to 4 options, and a period of `1d`, `3d`, or
+`7d`. Supply all three poll flags together, or the corresponding fields in a
+JSON `poll` object. Missing or empty options fail validation during dry-run.
+
 Create scheduled post with JSON payload:
 
 ```bash

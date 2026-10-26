@@ -1,0 +1,10 @@
+{
+  "publishMode": "DRAFT",
+  "poll": {
+    "question": "Which topic should we cover next?",
+    "options": ["Product tips", "Behind the scenes"],
+    "period": "3d"
+  },
+  "comment": null,
+  "platforms": null
+}

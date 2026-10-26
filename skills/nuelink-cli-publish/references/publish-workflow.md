@@ -29,6 +29,7 @@ automatic text splitting on supported platforms.
 - Scheduling requires a time at least 10 minutes in the future according to the server. Recheck the resolved time immediately before the confirmed request; do not silently move an expired or too-soon time.
 - Never copy the placeholder literally or use a fixed calendar date in examples.
 - Delayed comments use `--comment-delay <minutes>` with `--comment`; the delay is an integer number of minutes after publishing and must be at least `1`.
+- Polls require `--poll-question`, `--poll-options` with 2 to 4 choices, and `--poll-period` (`1d`, `3d`, or `7d`). JSON payloads require the same three fields inside `poll`; a null poll requires a caption.
 - Run every upload or post mutation with `--dry-run` before requesting confirmation.
 - Use `schedule` and `brand-posts` to resolve the current state before moving or updating a queued or scheduled post.
 - `posts:update --caption` changes the text of a non-poll, unpublished post without changing its media; captions must contain 1–3000 characters.

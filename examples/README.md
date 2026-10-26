@@ -19,6 +19,10 @@ fixture includes the `loadOldPosts` input. The automation list fixture exposes
 the saved draft behavior (`addPostsAsDraft`) and feed refresh interval
 (`refreshRate`); `loadOldPosts` is not returned in list responses.
 
+[The poll draft example](posts/poll.request.json) includes the required question,
+2 to 4 options, and supported period. A non-null poll cannot omit its options;
+`comment` and `platforms` may be null.
+
 - Replace tokens before running API calls in your environment.
 - Keep the response structure accurate and only swap placeholder values.
 - `BRAND_LOCAL_FUTURE_YYYY-MM-DD_HH:mm:ss` is a placeholder, not a sendable timestamp. Resolve and confirm a brand-local time at least 10 minutes ahead before using it.
