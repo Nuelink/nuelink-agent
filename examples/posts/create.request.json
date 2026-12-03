@@ -15,6 +15,22 @@
   "platforms": {
     "youtube": {
       "tags": ["sample", "announcement", "social"]
+    },
+    "googlemybusiness": {
+      "uploadToPhotosSection": true,
+      "type": "OFFER",
+      "event": {
+        "title": "Holiday offer",
+        "startDate": "2099-12-30",
+        "startTime": "09:00:00",
+        "endDate": "2099-12-31",
+        "endTime": "18:00:00"
+      },
+      "offer": {
+        "couponCode": "SAVE20",
+        "redeemOnlineUrl": "https://example.com/offer",
+        "termsConditions": "One per customer."
+      }
     }
   }
 }

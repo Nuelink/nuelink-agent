@@ -15,6 +15,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Google Business Profile EVENT and OFFER post fields to the CLI publish workflow and request example.
 - Initial repository setup for maintaining and reviewing skills.
 - Governance docs: contributing guide and security policy.
 - CI workflow for markdown linting and skill validation.
