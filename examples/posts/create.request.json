@@ -2,6 +2,7 @@
   "title": "Sample Post Title",
   "caption": "Sample post body used for documentation examples.",
   "autoThreadText": true,
+  "aiGenerated": true,
   "publishMode": "DRAFT",
   "scheduledAt": null,
   "media": [
